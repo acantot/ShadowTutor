@@ -1,24 +1,24 @@
-**This personal project is for educational, non-commercial purposes. This has also been possible thanks to the following libraries:**
+##### What is ShadowTutor?
 
+ShadowTutor is an all-in-one prototype that can be used to practice listening and speaking skills in language learning, along with [task-based learning (TBLT)](https://en.wikipedia.org/wiki/Task-based_language_teaching) activities. Based on the content, ShadowTutor will automatically generate custom exercises, including vocabulary, listening and speaking exercises.
 
+Currently, ShadowTutor only works in English, but may cover other languages long-term.
 
-PySide6
+**This personal project has been made for educational, non-commercial purposes.**
 
-spaCy
+##### How to install?
 
-SciPy
+ShadowTutor has been possible thanks to the external libraries included in requirements.txt! In order to properly execute this project, you need to install the modules in requirements.txt. Also, I adapted some code from the user "cessen" and his non-related script "subs\_extract"!
 
-soundfile
+To install the list of dependencies, run:
 
-gTTS
+```bash
 
-python-sounddevice
+pip install -r requirements.txt
 
-subs\_extract
+```
+**Please, see 'NOTICE.txt' and '/third\_party\_licenses' for further license texts.**
 
-
-
-Please, see 'NOTICE.txt' and '/third\_party\_licenses' for full license texts.
 
 ![Step 1](images/1.png)
 
