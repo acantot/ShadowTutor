@@ -20,12 +20,16 @@ pip install -r requirements.txt
 ## How to execute?
 
 #### Step 1. Open "interfaz.py"
-![Step 1](images/1.png)
+<img src="images/1.png" alt="Step 1">
+
 #### Step 2. Upload both a **video/audio** (.mp4, .mp3) and a **subtitle file** (.srt).
-![Step 2](images/2.png)
+<img src="images/2.png" alt="Step 2">
 
 #### Step 3. Practise oral skills in English!
-![Step 3](images/3.png)
-![Step 4](images/4.png)
-![Step 5](images/5.png)
-![Step 6](images/6.png)
+<img src="images/3.png" alt="Step 3" height="375">
+
+<img src="images/4.png" alt="Step 4" height="375">
+
+<img src="images/5.png" alt="Step 5" height="375">
+
+<img src="images/6.png" alt="Step 6" height="375">
