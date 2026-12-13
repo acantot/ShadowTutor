@@ -1,6 +1,6 @@
 # What is ShadowTutor?
 
-ShadowTutor is an all-in-one prototype that can be used to practice listening and speaking skills in language learning, along with [task-based learning (TBLT)](https://en.wikipedia.org/wiki/Task-based_language_teaching) activities. Based on the content, ShadowTutor will automatically generate custom exercises, including vocabulary, listening and speaking exercises. Currently, ShadowTutor only works in English, but may cover other languages in the long term.
+ShadowTutor is an all-in-one prototype that can be used to practice listening and speaking skills in language learning, along with [task-based learning (TBLT)](https://en.wikipedia.org/wiki/Task-based_language_teaching) activities. Based on the content, ShadowTutor will automatically generate custom exercises related to vocabulary, listening and speaking. Currently, ShadowTutor only works in English, but may cover other languages in the long term.
 
 *This personal project has been made for educational, non-commercial purposes.*
 
